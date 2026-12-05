@@ -1,8 +1,8 @@
 name: astrbot_plugin_wake_all
 display_name: 全量唤醒
 author: 小雨季
-version: 1.5.1
-desc: 在 WebUI 里勾选插件，被勾选插件的指令免 @ 免前缀即可触发；不勾选则不生效。
+version: 1.6.0
+desc: 去掉 @ 与唤醒前缀限制，任意消息都能直接唤醒机器人，加载即生效且无需任何配置。
 repo: https://github.com/Nxxx-x/astrbot_plugin_wake_all
 support_platforms:
   - aiocqhttp
@@ -17,8 +17,3 @@ support_platforms:
   - satori
   - misskey
   - line
-views:
-  - name: settings
-    target: plugin_page
-    title: 唤醒设置
-    description: 勾选需要免 @ 免前缀的插件
