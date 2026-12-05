@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>唤醒设置</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>唤醒设置</h1>
+  <p class="sub">
+    勾选的插件，它注册的指令不用 <code>@</code> 也不用 <code>/</code> 就能触发。
+    一个都不勾，插件不生效，机器人保持原来的唤醒方式。
+  </p>
+
+  <div class="card">
+    <div class="bar">
+      <input id="search" class="search" type="search" placeholder="搜索插件…" autocomplete="off">
+    </div>
+    <div class="list" id="list">
+      <div class="empty">正在读取插件列表…</div>
+    </div>
+    <div class="foot">
+      <span class="status" id="status">—</span>
+      <button class="primary" id="save" type="button">保存</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
