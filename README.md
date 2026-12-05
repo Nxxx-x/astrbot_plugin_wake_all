@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/Nxxx-x/astrbot_plugin_wake_all@main/logo.png" width="150" alt="全量唤醒">
+  <img src="https://cdn.jsdelivr.net/gh/Nxxx-x/astrbot_plugin_wake_all@main/logo.png?v=151" width="150" alt="全量唤醒">
 </p>
 
 # 全量唤醒 · astrbot_plugin_wake_all
